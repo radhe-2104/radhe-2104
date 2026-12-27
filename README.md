@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Radhe Yadav
 
-<!--
-**radhe-2104/radhe-2104** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a third-year B.Tech Computer Science and Engineering student (2024–2028) at Siwan College of Engineering & Management, Siwan, Bihar, currently based in Bengaluru, India.
 
-Here are some ideas to get you started:
+## What I'm learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python, Artificial Intelligence and Full-Stack Development
+
+## Skills
+
+- Python
+- C
+- HTML
+
+## Recent learning
+
+- Completed Tata, Deloitte and HPE job simulations in December 2026
+- Building an AI Assistant as a learning project
+
+## Opportunities
+
+I am open to software internships.
+
+## Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/radhe-yadav-4678652bb/)
